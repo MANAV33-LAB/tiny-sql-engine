@@ -1,7 +1,7 @@
 import struct
 
 ROW_FORMAT = '<? I 32s 255s'
-ROW_SIZE = struct.calcsize(ROW_FORMAT) # 292 bytes
+ROW_SIZE = struct.calcsize(ROW_FORMAT) 
 
 class Row:
     def __init__(self, id, username, email, is_deleted=False):

@@ -408,11 +408,11 @@
 <header>
   <div class="badge">
     <span class="badge-dot"></span>
-    Live Benchmark Tool
+  
   </div>
-  <h1>Custom Database Engine Benchmark</h1>
+  <h1>Tiny SQL</h1>
   <p class="subtitle">
-    Compare <strong>Sequential</strong>, <strong>Hash Table</strong>, and <strong>B+ Tree</strong>
+    Compare <strong>HEAP</strong>, <strong>Hash Table</strong>, and <strong>B+ Tree</strong>
     storage engines. Measure real disk I/O, time, and storage overhead side‑by‑side.
   </p>
 </header>
@@ -443,7 +443,7 @@
         <div class="field">
           <label for="insert-method">Engine Method</label>
           <select id="insert-method">
-            <option value="sequential">⬛  Sequential (Linear Scan)</option>
+            <option value="sequential">⬛  HEAP</option>
             <option value="hash">🟦  Hash Table</option>
             <option value="btree">🌲  B+ Tree</option>
           </select>
@@ -486,7 +486,7 @@
         <div class="field">
           <label for="find-method">Engine Method</label>
           <select id="find-method">
-            <option value="sequential">⬛  Sequential (Linear Scan)</option>
+            <option value="sequential">⬛  HEAP</option>
             <option value="hash">🟦  Hash Table</option>
             <option value="btree">🌲  B+ Tree</option>
           </select>
@@ -540,7 +540,7 @@
         <div class="field">
           <label for="delete-method">Engine Method</label>
           <select id="delete-method">
-            <option value="sequential">⬛  Sequential (Linear Scan)</option>
+            <option value="sequential">⬛  HEAP</option>
             <option value="hash">🟦  Hash Table</option>
             <option value="btree">🌲  B+ Tree</option>
           </select>
@@ -564,7 +564,7 @@
 </div><!-- /.app -->
 
 <footer>
-  Built for <span>Custom DBMS College Project</span> — Sequential · Hash Table · B+ Tree
+  MADE BY <span>MANAV , SUSHANT , ROHIT , ABHAY</span> 
 </footer>
 
 <script>
@@ -602,7 +602,7 @@
 
   function engineLabel(method) {
     const map = {
-      sequential: 'Sequential (Linear Scan)',
+      sequential: 'HEAP(LINEAR SCAN)',
       hash:       'Hash Table',
       btree:      'B+ Tree',
     };

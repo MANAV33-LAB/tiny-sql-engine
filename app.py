@@ -27,7 +27,7 @@ ENGINES = {
 }
 
 def _resolve(method: str):
-    """Return (engine, pager) for the requested method string."""
+    
     key = method.strip().lower()
     if key not in ENGINES:
         return None, None

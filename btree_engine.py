@@ -44,7 +44,7 @@ class BTreeEngine:
             LeafNode.insert_row(root_data, insert_index, row.serialize())
             self.pager.write_page(0, bytes(root_data))
 
-        else:  # Internal Node — traverse to the correct leaf and insert there
+        else:  
             import struct
             current_page_num = 0
             while True:
